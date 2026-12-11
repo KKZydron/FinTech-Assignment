@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+outputs/
+charts/
+fintech_summary.csv
+revolut_private_valuation.csv
